@@ -1,5 +1,5 @@
 ---
-title: "Addendum: Swapping Stamp Duty for a Land Tax, and What Japan's Zoning Could Teach Us"
+title: "Addendum: A Land Tax for Stamp Duty, Japan-Style Zoning, and Selling Density"
 tags: ["Irish Housing"]
 date: 2026-11-29
 output:
@@ -9,7 +9,7 @@ output:
       js: ["@copy-button", "@fold-details", "@callout", "@sidenotes", "@appendix"]
 ---
 
-*An addendum to "The Architecture of Profit". The series leaned on the state: capture the planning uplift, build directly where developers won't. This post looks at two measures from the other direction, ones that use prices and permission rather than public delivery. Neither replaces the earlier proposals. Both deal with the same problem: scarce, well-located, permitted land earning a rent nobody worked for.*
+*An addendum to "The Architecture of Profit". The series leaned on the state: capture the planning uplift, build directly where developers won't. This post looks at three measures from the other direction, ones that use prices and permission rather than public delivery. None replaces the earlier proposals. All three deal with the same problem: scarce, well-located, permitted land earning a rent nobody worked for.*
 
 ---
 
@@ -19,7 +19,7 @@ Post 7 made the point that there are two ways to deal with the planning rent. Yo
 
 That was a gap. If the developer margin comes from permission being rationed, then making permission plentiful is a remedy too, and it's one that people who'd never vote for a 90% levy can support.
 
-Two other market-side changes, judicial review reform and lower VAT on new homes, are already under way, so I leave them out here. That leaves two: cutting stamp duty and paying for it with a land tax, and looking seriously at Japanese-style zoning.
+Two other market-side changes, judicial review reform and lower VAT on new homes, are already under way, so I leave them out here. That leaves three: cutting stamp duty and paying for it with a land tax, looking seriously at Japanese-style zoning, and selling the right to build above a set density instead of giving it away.
 
 ## Part one: swap stamp duty for a land tax
 
@@ -87,9 +87,34 @@ The series found Irish developers keeping around 80% of the value they add. Much
 
 The realistic version probably isn't copying Japan wholesale. It's a national set of standard residential zones with fixed limits on height and density, where a compliant scheme on zoned and serviced land is approved without a discretionary decision. Councils would keep the power to decide which zone applies where, which is where the local democratic debate belongs. Building standards and tenancy rules would stay exactly as they are.
 
-## How the two fit together
+## Part three: sell the extra density instead of giving it away
 
-The two ideas complement each other. Plentiful permission stops the planning rent being so large in the first place. A land tax collects part of whatever rent remains, every year, instead of letting it build up in whoever holds the site. Swapping stamp duty for that tax keeps people moving and stops the overall tax take rising.
+### The idea
+
+Every zoning decision sets how much can be built on a site: so many storeys, so much floor space. Extra density is valuable. A site cleared for eight storeys is worth far more than the same site cleared for four, and today, when a council or the planning appeals board allows more height on a particular scheme, that extra value goes to whoever owns the site.
+
+Selling density means fixing a base level of development by right, and charging for anything above it. A developer who wants to go from four storeys to eight pays for the extra floor space, either at a published price per square metre or by bidding for it at auction. The money goes to the public, ideally ring-fenced for the water, transport and schools the extra homes will need.
+
+### Why it fits the series
+
+It's land value capture, done through a price rather than a levy. The developer only buys extra density if the homes it allows are worth more than the charge, so it doesn't stop schemes that make sense. And the uplift that this series found landing in developer margins goes to the public instead.
+
+It also sits naturally on top of Japanese-style zoning. The base density is the by-right part: comply and you can build, with no case-by-case decision. Anything above the base, up to a fixed ceiling, is bought rather than negotiated. That takes the discretion, and the lobbying that comes with it, out of the most valuable decisions in planning.
+
+### Where it's been done
+
+- **São Paulo** sets a basic building allowance across the city and charges for building above it. In its large regeneration areas it goes further, selling building-rights certificates, called CEPACs, at public auction on the stock exchange, with the proceeds paying for the area's infrastructure.
+- **New York** lets owners sell unused building rights ("air rights") to neighbouring sites, so density is bought and sold between owners rather than granted by the city.
+
+Ireland already charges developers in a fixed way through development contributions and Part V. Neither is linked to the value of the extra density a permission grants, which is the thing this would price.
+
+### The catch
+
+Everything depends on where the base is set. Set it too high and there's nothing left to sell. Set it too low and the charge becomes a tax on building at a time when we need more homes, which would work against the Japanese zoning idea. The price also needs to be predictable. A published tariff per square metre, updated each year, is easier for small builders to plan around than an auction, even if an auction gets a better price on the most valuable sites. And if the money disappears into general spending rather than local infrastructure, communities have every reason to keep opposing density.
+
+## How they fit together
+
+The three ideas complement each other. Plentiful permission stops the planning rent being so large in the first place. Selling density above a by-right base turns the most valuable planning decisions into a transparent price, paid to the public. A land tax collects part of whatever rent remains, every year, instead of letting it build up in whoever holds the site. Swapping stamp duty for that tax keeps people moving and stops the overall tax take rising.
 
 This is still a sketch, and there's a lot I haven't worked out, including the revenue numbers. But it means the series doesn't only offer the state as the answer. Some of the fix can come from the market, as long as it's a market where permission isn't rationed and land doesn't escape tax.
 
@@ -99,7 +124,8 @@ This is still a sketch, and there's a lot I haven't worked out, including the re
 - How would land be valued separately from buildings, and who would do it?
 - Which Irish areas have zoned, serviced land where by-right approval could be piloted?
 - How would by-right zoning interact with the existing system of development plans and appeals?
+- Where should the base density sit, and should extra density be priced by tariff or auction?
 
 ---
 
-> *Sources: Stamp duty rates — Revenue Commissioners (residential rates, including the 6% band above €1.5m introduced in Budget 2025, and the 15% rate on bulk purchases of houses). Effect of stamp duty on mobility — Hilber, C. and Lyytikäinen, T. (2017), "Transfer taxes and household mobility", Journal of Urban Economics. Mirrlees, J. et al. (2011), Tax by Design, Institute for Fiscal Studies. Site value tax — Commission on Taxation Report (2009); NESC Report 150 (2020). ACT stamp duty phase-out — ACT Government tax reform (2012, twenty-year transition). NSW First Home Buyer Choice — introduced January 2023, closed to most buyers mid-2023. Japanese zoning — City Planning Act 1968 as amended (thirteen use zones since 2018); Tokyo housing supply and prices as cited in Post 7. Garden-cabin exemption — see "A Note on Progress Ireland" (October 2026).*
+> *Sources: Stamp duty rates — Revenue Commissioners (residential rates, including the 6% band above €1.5m introduced in Budget 2025, and the 15% rate on bulk purchases of houses). Effect of stamp duty on mobility — Hilber, C. and Lyytikäinen, T. (2017), "Transfer taxes and household mobility", Journal of Urban Economics. Mirrlees, J. et al. (2011), Tax by Design, Institute for Fiscal Studies. Site value tax — Commission on Taxation Report (2009); NESC Report 150 (2020). ACT stamp duty phase-out — ACT Government tax reform (2012, twenty-year transition). NSW First Home Buyer Choice — introduced January 2023, closed to most buyers mid-2023. Japanese zoning — City Planning Act 1968 as amended (thirteen use zones since 2018); Tokyo housing supply and prices as cited in Post 7. Density sales — São Paulo Strategic Master Plan (basic building allowance with a charge above it, the outorga onerosa) and CEPAC auctions for urban operations; New York City transferable development rights. Garden-cabin exemption — see "A Note on Progress Ireland" (October 2026).*
