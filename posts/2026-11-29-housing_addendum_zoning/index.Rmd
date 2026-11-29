@@ -1,0 +1,131 @@
+---
+title: "Addendum: A Land Tax for Stamp Duty, Japan-Style Zoning, and Selling Density"
+tags: ["Irish Housing"]
+date: 2026-11-29
+output:
+  html:
+    meta:
+      css: ["@default", "@article", "@callout"]
+      js: ["@copy-button", "@fold-details", "@callout", "@sidenotes", "@appendix"]
+---
+
+*An addendum to "The Architecture of Profit". The series leaned on the state: capture the planning uplift, build directly where developers won't. This post looks at three measures from the other direction, ones that use prices and permission rather than public delivery. None replaces the earlier proposals. All three deal with the same problem: scarce, well-located, permitted land earning a rent nobody worked for.*
+
+---
+
+## Why look the other way
+
+Post 7 made the point that there are two ways to deal with the planning rent. You can capture it once it exists, which is what Denmark and the Netherlands do through land taxes and public land management. Or you can stop it becoming scarce in the first place, which is closer to what Tokyo does. The five interventions in that post all took the first route. I described the second and then didn't propose anything on it.
+
+That was a gap. If the developer margin comes from permission being rationed, then making permission plentiful is a remedy too, and it's one that people who'd never vote for a 90% levy can support.
+
+Two other market-side changes, judicial review reform and lower VAT on new homes, are already under way, so I leave them out here. That leaves three: cutting stamp duty and paying for it with a land tax, looking seriously at Japanese-style zoning, and selling the right to build above a set density instead of giving it away.
+
+## Part one: swap stamp duty for a land tax
+
+### What's wrong with stamp duty
+
+Stamp duty is charged every time a home changes hands. For residential property in Ireland it's 1% up to €1 million, 2% on the slice between €1 million and €1.5 million, and 6% above that, with a higher 15% rate on bulk purchases of houses by large investors.
+
+The problem with taxing transactions is that it discourages them. A tax that's only paid when you move makes people move less: an older couple in a four-bed house stays put rather than downsizing, and a family that would move closer to work doesn't. Housing ends up allocated less well than it could be, at exactly the time we're short of it. UK research on its own stamp duty found a sizeable drop in household moves from even a small rise in the rate, and the Mirrlees Review, the big UK tax review of 2011, recommended getting rid of stamp duty altogether.
+
+There's also a fairness problem. Stamp duty hits whoever happens to be moving that year, rather than whoever holds valuable land.
+
+### What a land tax does differently
+
+A site value tax is charged every year on the value of the land a property sits on, not the building. You can't make more land, so the tax doesn't discourage building. If anything it encourages it, because holding a valuable site empty or underused costs money. It's also the tax most closely tied to what this series is about: a site's value rises because of zoning, roads, transport and the town growing around it, not because of anything its owner did.
+
+The idea isn't new. The Commission on Taxation found a strong case for a site value tax in 2009, and NESC returned to it in 2020. What it lacked was a way to sell it.
+
+### Making it a swap, not a new tax
+
+The obvious pitch is that this isn't a new tax but a better one. Cut residential stamp duty, and raise the same money through a site value tax.
+
+The hard part is the transition. Someone who bought last year paid stamp duty up front and would then face an annual land tax as well, paying twice. There are a few ways to handle that:
+
+- **Phase it slowly.** The Australian Capital Territory started phasing stamp duty out in 2012 and is raising land-based rates over about twenty years, so no single cohort takes the full hit.
+- **Credit what people have already paid.** Recent buyers could offset the stamp duty they paid against their land tax for a set number of years.
+- **Let buyers choose.** New South Wales briefly let first-time buyers choose between stamp duty up front and an annual land tax, in 2023. A new government scrapped it within months, which says something about how fragile these reforms are politically.
+
+I'd keep the 15% bulk-purchase rate. It's there to stop large investors outbidding households for whole estates, which is a separate problem from ordinary stamp duty.
+
+### The catch
+
+A land tax only works if land values are assessed fairly and kept up to date, and Ireland doesn't currently value land separately from buildings. Setting that up is real work. The Local Property Tax already values homes, so a land tax would sit alongside it or replace it. It also asks homeowners, the biggest voting group, to accept an annual bill linked to the value of the very thing they own. The swap makes that easier to argue for, but it doesn't make it easy.
+
+## Part two: what Japan's zoning does, and whether it would work here
+
+### How it works
+
+Japan sets its zoning rules nationally. The City Planning Act of 1968 created a fixed menu of zones, now thirteen, running from low-rise residential through commercial to exclusively industrial. Each zone comes with national limits on height, floor area and site coverage. Local councils decide which zone applies to which land, but they can't invent their own rules or add extra conditions.
+
+Two features matter most:
+
+- **The zones are cumulative.** A more intensive zone allows everything the less intensive ones do. Housing is allowed in almost every zone except the exclusively industrial one, so homes can go up across most of a city, not just on land specifically set aside for them.
+- **If you comply, you can build.** A proposal that fits its zone's rules gets a building confirmation, which is a check against the rules rather than a judgement call. There's no case-by-case decision, and neighbours can't block a compliant building just because they don't like it.
+
+Tokyo, a growing city of about fourteen million, builds on the order of a hundred thousand homes a year, and real prices and rents there have stayed broadly flat for decades.
+
+### What it doesn't do
+
+It isn't a free-for-all. Japan's building standards are strict, not least because of earthquakes. What it removed was the discretion over whether to allow a building, not the rules on how it's built. That's the opposite of the garden-cabin exemption I criticised in the Progress Ireland note, which removed the standards and the tenancy oversight as well as the planning permission.
+
+And it doesn't make land cheap. Central Tokyo land is among the most expensive anywhere. What changes is that the cost of a well-located site gets spread across many more homes, so each one carries less of it.
+
+### Why it's relevant to the margins in this series
+
+The series found Irish developers keeping around 80% of the value they add. Much of that is a return on holding permission in a system where permission is scarce and slow. If permission came automatically with the zoning, there'd be little point paying a premium for a site that already has it, and the margin would fall through competition rather than through tax.
+
+### What would make it hard here
+
+- **Ireland's planning is built on discretion.** Development plans set the zoning, but every significant project still needs its own permission, decided case by case and open to objection and appeal. Moving to rules-based approval would be a change of philosophy, not a tweak.
+- **Infrastructure, not permission, is often the real limit.** Plenty of zoned land in Ireland can't be built on because it doesn't have water or wastewater connections. By-right zoning on land without services doesn't produce homes.
+- **People like having a say.** Taking away the right to object to compliant buildings is a large political ask, and Ireland has seen what happens when that power is abused as well as when it's used well.
+- **Japan's housing culture is different.** Japanese houses lose value over time and are often rebuilt, so people expect to buy new. Irish homes are treated as appreciating assets, which affects both demand and politics.
+
+### A version that might fit
+
+The realistic version probably isn't copying Japan wholesale. It's a national set of standard residential zones with fixed limits on height and density, where a compliant scheme on zoned and serviced land is approved without a discretionary decision. Councils would keep the power to decide which zone applies where, which is where the local democratic debate belongs. Building standards and tenancy rules would stay exactly as they are.
+
+## Part three: sell the extra density instead of giving it away
+
+### The idea
+
+Every zoning decision sets how much can be built on a site: so many storeys, so much floor space. Extra density is valuable. A site cleared for eight storeys is worth far more than the same site cleared for four, and today, when a council or the planning appeals board allows more height on a particular scheme, that extra value goes to whoever owns the site.
+
+Selling density means fixing a base level of development by right, and charging for anything above it. A developer who wants to go from four storeys to eight pays for the extra floor space, either at a published price per square metre or by bidding for it at auction. The money goes to the public, ideally ring-fenced for the water, transport and schools the extra homes will need.
+
+### Why it fits the series
+
+It's land value capture, done through a price rather than a levy. The developer only buys extra density if the homes it allows are worth more than the charge, so it doesn't stop schemes that make sense. And the uplift that this series found landing in developer margins goes to the public instead.
+
+It also sits naturally on top of Japanese-style zoning. The base density is the by-right part: comply and you can build, with no case-by-case decision. Anything above the base, up to a fixed ceiling, is bought rather than negotiated. That takes the discretion, and the lobbying that comes with it, out of the most valuable decisions in planning.
+
+### Where it's been done
+
+- **São Paulo** sets a basic building allowance across the city and charges for building above it. In its large regeneration areas it goes further, selling building-rights certificates, called CEPACs, at public auction on the stock exchange, with the proceeds paying for the area's infrastructure.
+- **New York** lets owners sell unused building rights ("air rights") to neighbouring sites, so density is bought and sold between owners rather than granted by the city.
+
+Ireland already charges developers in a fixed way through development contributions and Part V. Neither is linked to the value of the extra density a permission grants, which is the thing this would price.
+
+### The catch
+
+Everything depends on where the base is set. Set it too high and there's nothing left to sell. Set it too low and the charge becomes a tax on building at a time when we need more homes, which would work against the Japanese zoning idea. The price also needs to be predictable. A published tariff per square metre, updated each year, is easier for small builders to plan around than an auction, even if an auction gets a better price on the most valuable sites. And if the money disappears into general spending rather than local infrastructure, communities have every reason to keep opposing density.
+
+## How they fit together
+
+The three ideas complement each other. Plentiful permission stops the planning rent being so large in the first place. Selling density above a by-right base turns the most valuable planning decisions into a transparent price, paid to the public. A land tax collects part of whatever rent remains, every year, instead of letting it build up in whoever holds the site. Swapping stamp duty for that tax keeps people moving and stops the overall tax take rising.
+
+This is still a sketch, and there's a lot I haven't worked out, including the revenue numbers. But it means the series doesn't only offer the state as the answer. Some of the fix can come from the market, as long as it's a market where permission isn't rationed and land doesn't escape tax.
+
+### Open questions
+
+- How much does Irish residential stamp duty raise in a typical year, and what land tax rate would replace it?
+- How would land be valued separately from buildings, and who would do it?
+- Which Irish areas have zoned, serviced land where by-right approval could be piloted?
+- How would by-right zoning interact with the existing system of development plans and appeals?
+- Where should the base density sit, and should extra density be priced by tariff or auction?
+
+---
+
+> *Sources: Stamp duty rates — Revenue Commissioners (residential rates, including the 6% band above €1.5m introduced in Budget 2025, and the 15% rate on bulk purchases of houses). Effect of stamp duty on mobility — Hilber, C. and Lyytikäinen, T. (2017), "Transfer taxes and household mobility", Journal of Urban Economics. Mirrlees, J. et al. (2011), Tax by Design, Institute for Fiscal Studies. Site value tax — Commission on Taxation Report (2009); NESC Report 150 (2020). ACT stamp duty phase-out — ACT Government tax reform (2012, twenty-year transition). NSW First Home Buyer Choice — introduced January 2023, closed to most buyers mid-2023. Japanese zoning — City Planning Act 1968 as amended (thirteen use zones since 2018); Tokyo housing supply and prices as cited in Post 7. Density sales — São Paulo Strategic Master Plan (basic building allowance with a charge above it, the outorga onerosa) and CEPAC auctions for urban operations; New York City transferable development rights. Garden-cabin exemption — see "A Note on Progress Ireland" (October 2026).*
