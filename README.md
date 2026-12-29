@@ -74,34 +74,31 @@ Pushes to `main` trigger a GitHub Actions build and deploy to GitHub Pages. Post
 
 ---
 
-## AT Protocol comments
+## Live AT Protocol comments
 
-The Pages build stages released posts, then runs the pinned [litedown adapter](https://github.com/CathalByrneGit/atproto-comments/tree/905fde53418537bd368e74f62e487e755f593abf/examples/litedown). It sends public post URLs to the index and reads records from their authors’ servers. Readers can use the saved discussion without JavaScript. Under the Open policy the browser also refreshes on load and supports create-only sign-in, comments and replies. The browser checks the public fingerprints of hidden records and blocked authors. Treat these as discoverable by anyone with a candidate identifier. Other policies use static rendering only.
+The [browser widget](https://github.com/CathalByrneGit/atproto-comments/tree/be216318b5bd382c3bea6089dae717c9b71fe352/examples/browser) loads native comments directly from the public index and supported account servers on page load, on manual refresh and after posting. New comments do not need a site rebuild. JavaScript is required for comments. The article itself works without it.
 
-The build pins external theme scripts in `R/theme-scripts.json`. Review new dependencies and update their resolved URL and SHA-384 integrity value when upgrading the theme. Test changes with a clean build. Keep all sites on this origin trusted because they share browser storage.
+The Pages build installs scripts, OAuth metadata and exclusion fingerprints on released posts. It does not retrieve or embed threads. There are no external discussion imports. The policy defaults to open. Only open discussions support this live widget. Other policies disable it.
 
-### Review locally
+### Build locally
 
-For read-only external threads, edit `R/discussions.json`. Use the released path (for example `/posts/example/`) as the key. Its value may contain `document` (the Standard.site document AT URI) and/or `post` (the Bluesky announcement's `uri` and `cid` as an object). Select only verified article bindings. The article URL must match exactly. An empty map leaves native comments alone. The extra section refreshes on builds and follows the same block and hide lists. No external thread appears in the native reply form.
-
-Keep the comments checkout beside this blog and run `npm ci` there with Node 24. Use Python 3 and the blog's R packages. From a clean blog build with an empty or absent `_site`, run
+Keep the comments checkout beside this blog and run `npm ci` there with Node 24. From a clean blog checkout with R dependencies installed, run
 
 ```sh
 Rscript build.R
 Rscript --vanilla R/stage.R
 Rscript --vanilla R/comments.R
-node ../atproto-comments/dashboard/server.mjs --state .reader/blog
 ```
 
-Open the private dashboard link locally. Hide a comment or block an author, then rerun `Rscript --vanilla R/comments.R` to check the staged pages. Keep the entire `.reader/` directory private and backed up. The staging script copies HTML, the theme stylesheet, PNG figures and the frozen CSV and RDS data. Extend its file list when introducing other public assets.
+The installer pins theme scripts using `R/theme-scripts.json`. Review new dependencies and update their resolved URLs and hashes. Keep the entire OAuth origin trusted. Only deploy `_site`.
 
-### Publish decisions
+### Moderation
 
-Open is the default. Valid comments and replies appear automatically on the next build. The hosted runner starts fresh on each deployment. To apply local decisions, replace the repository Actions secret `COMMENTS_MODERATION` with the contents of `.reader/blog/moderation.json` and rerun **Deploy Blog**. With the GitHub CLI installed and authenticated, use
+Keep `.reader/blog/moderation.json` private. Use the existing hidden record URI and blocked account DID arrays. To publish changed decisions, update the Actions secret and rerun the workflow.
 
 ```sh
 gh secret set COMMENTS_MODERATION < .reader/blog/moderation.json
 gh workflow run deploy.yml --ref main
 ```
 
-The runner receives the saved policy and decisions for filtering. Never upload the ledger, reports or held bodies. Without the secret, all validated threads are displayed. Decisions in the local dashboard do not automatically update the hosted copy. The fresh runner depends on current discovery, so an index outage can temporarily omit comments. The next daily deployment retries discovery.
+Changes to moderation need a deployment. Fingerprints are visible and can be checked against known identifiers. The build does not populate a private review queue.

@@ -20,26 +20,18 @@ explain how they handle data and international transfers.
 
 ## How comments appear
 
-**This blog stores a copy of public comments.** When I rebuild the site,
-I use Microcosm’s public index to find AT Protocol comments linked to each
-post and check the records on the authors’ servers. The text and author
-details become part of the HTML hosted on GitHub Pages. You can read
-that saved copy with JavaScript turned off.
+Comments load in your browser when you open a post with JavaScript enabled.
+The blog build no longer fetches comments or saves their text in the page.
+You can read the article with JavaScript off. Reading comments requires
+JavaScript and a connection to the services below.
 
-With JavaScript enabled, opening a post also checks for new comments.
-Your browser sends the post URL to Microcosm and may contact plc.directory,
-Bluesky’s public handle resolver and supported account servers, including
-Eurosky and Bluesky. They receive your IP address and the public identifiers
-needed for each lookup. Checking again repeats these requests. A live
-comment can appear in your browser before the next saved copy is built.
-
-Some posts may also have a **Discussion elsewhere** section. When I link
-a post to a Standard.site document or Bluesky announcement, the site build
-can copy public Leaflet comments, Pckt notes and Bluesky replies into that
-section. It shows the source, text, date and account handle when verified.
-The section updates when I rebuild the blog. A removed reply may remain
-visible until then. Your browser makes no extra requests to read it.
-You can ask me to hide a reply here using the email above.
+Your browser sends the post URL to Microcosm’s public index to find
+comments. It may also contact plc.directory, Bluesky’s handle resolver
+and supported account servers, including Eurosky and Bluesky, to check
+the records and authors. These services receive your IP address and the
+public identifiers needed for each lookup. Checking for new comments
+or publishing repeats these requests. A service outage or indexing delay
+may leave the discussion incomplete.
 
 ## Signing in and posting
 
@@ -60,28 +52,26 @@ Avoid including information you don’t want to share publicly.
 
 Valid comments and replies can appear **without prior approval**. Anyone
 can read or copy the text, posting time, reply relationships and verified
-handle when available. The page source can also contain a permanent account
-identifier and record references. I can hide comments, hide conversations
+handle when available. The loaded discussion can also contain permanent account
+identifiers and record references. I can hide comments, hide conversations
 or block authors from appearing here.
 
 The live filter uses fingerprints of hidden records and blocked account
 identifiers. Someone who already knows an identifier can check whether
 it is on that list.
 
-The blog normally rebuilds daily. If you edit or delete a record at its
-source, a live check may pick up the change sooner. The saved page can
-still show the old version until the next successful rebuild. Hosting
-caches and deployment archives can retain older copies for longer.
-Hiding it here leaves the original record and any copies held elsewhere
-under their respective owners’ control.
+If you edit or delete a record at its source, a fresh check can reflect
+that change. An open tab may retain a previously loaded comment if a server
+is unavailable. Older versions of this blog included comments in the HTML.
+Caches and deployment archives may still contain those copies.
+Hiding a comment here leaves the original record and other copies under
+their respective owners’ control.
 
 ## What I keep and why
 
 I rely on my legitimate interests in running this site, hosting public
-discussion of my posts and preventing abuse. I keep public comments on the
-blog while they remain available and relevant to the discussion. For local
-review I keep a private copy of the last fetched discussion until it is
-refreshed or cleared. I keep record identifiers to find comments again and
+discussion of my posts and preventing abuse. For local moderation I may keep a private copy of a
+discussion until it is refreshed or cleared. I keep record identifiers to find comments again and
 moderation decisions for as long as they’re needed to manage the discussion.
 If you email me, I use your details to respond and keep the correspondence
 for as long as needed to deal with the request.

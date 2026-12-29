@@ -61,7 +61,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: CathalByrneGit/atproto-comments
-          ref: 905fde53418537bd368e74f62e487e755f593abf
+          ref: be216318b5bd382c3bea6089dae717c9b71fe352
           path: .reader/tool
           persist-credentials: false
 
@@ -69,7 +69,7 @@ jobs:
         working-directory: .reader/tool
         run: npm ci --include=dev --ignore-scripts --no-audit
 
-      - name: Render moderated discussions
+      - name: Install live comment widget
         env:
           COMMENTS_TOOL: .reader/tool
           COMMENTS_MODERATION: ${{ secrets.COMMENTS_MODERATION }}
