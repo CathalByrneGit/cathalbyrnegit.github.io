@@ -52,7 +52,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: CathalByrneGit/atproto-comments
-          ref: 9683cff2d17b9bb382ded373820a86b1eced1ff8
+          ref: ae34b7ab751fa6fb6bd904e3816bce87f85907c4
           path: .reader/tool
           persist-credentials: false
 

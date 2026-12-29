@@ -76,7 +76,7 @@ Pushes to `main` trigger a GitHub Actions build and deploy to GitHub Pages. Post
 
 ## AT Protocol comments
 
-The Pages build stages released posts, then runs the pinned [litedown adapter](https://github.com/CathalByrneGit/atproto-comments/tree/9683cff2d17b9bb382ded373820a86b1eced1ff8/examples/litedown). It sends public post URLs to the index and reads records from their authors’ servers. Readers can use the saved discussion without JavaScript. Under the Open policy the browser also refreshes on load and supports create-only sign-in, comments and replies. The browser checks the public fingerprints of hidden records and blocked authors. Treat these as discoverable by anyone with a candidate identifier. Other policies use static rendering only.
+The Pages build stages released posts, then runs the pinned [litedown adapter](https://github.com/CathalByrneGit/atproto-comments/tree/ae34b7ab751fa6fb6bd904e3816bce87f85907c4/examples/litedown). It sends public post URLs to the index and reads records from their authors’ servers. Readers can use the saved discussion without JavaScript. Under the Open policy the browser also refreshes on load and supports create-only sign-in, comments and replies. The browser checks the public fingerprints of hidden records and blocked authors. Treat these as discoverable by anyone with a candidate identifier. Other policies use static rendering only.
 
 The build pins external theme scripts in `R/theme-scripts.json`. Review new dependencies and update their resolved URL and SHA-384 integrity value when upgrading the theme. Test changes with a clean build. Keep all sites on this origin trusted because they share browser storage.
 

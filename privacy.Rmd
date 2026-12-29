@@ -43,7 +43,7 @@ or delete them.
 
 Your browser stores sign-in information in local storage and IndexedDB.
 Sign out on shared devices. Drafts, reply selections and references to
-recent submissions can stay in this tab’s session storage. Close the tab
+recent submissions can stay in this tab’s session storage. If a submission is interrupted, the browser keeps the pending text and record key here so it can check whether the post succeeded before offering a retry. Close the tab
 and clear site data if you want to remove local copies.
 
 Publishing creates a public record on your account, linked to the post
