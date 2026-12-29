@@ -27,6 +27,11 @@ jobs:
         with:
           r-version: release
           
+      - name: Install system libraries for curl, images, units and sf
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libcurl4-openssl-dev libpng-dev libjpeg-dev libudunits2-dev libgdal-dev libgeos-dev libproj-dev
+
       - name: Install R packages
         run: |
           Rscript -e "
@@ -56,7 +61,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: CathalByrneGit/atproto-comments
-          ref: fdd87bb3cac4f6597cc8a7ee07712ffee6695176
+          ref: 905fde53418537bd368e74f62e487e755f593abf
           path: .reader/tool
           persist-credentials: false
 
