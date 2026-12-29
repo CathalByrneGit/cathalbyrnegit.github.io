@@ -30,13 +30,17 @@ jobs:
       - name: Install R packages
         run: |
           Rscript -e "
-            options(repos = c(
-              yihui = 'https://yihui.r-universe.dev',
-              CRAN  = 'https://cloud.r-project.org'
-            ))
             pkgs <- c('litedown','lt','gglite','xfun','csodata','eurostat',
                       'dplyr','tidyr','stringr','ggplot2','ggrepel','ggtext')
-            install.packages(pkgs[!sapply(pkgs, requireNamespace, quietly = TRUE)])
+            options(timeout = 300)
+            for (mirror in c('https://cloud.r-project.org', 'https://cran.r-project.org', 'https://cran.rstudio.com')) {
+              missing <- setdiff(pkgs, rownames(installed.packages()))
+              if (!length(missing)) break
+              options(repos = c(yihui = 'https://yihui.r-universe.dev', CRAN = mirror))
+              try(install.packages(missing))
+            }
+            missing <- pkgs[!vapply(pkgs, requireNamespace, logical(1), quietly = TRUE)]
+            if (length(missing)) stop('Missing R packages ', paste(missing, collapse = ', '))
           "
 
       - name: Build site
