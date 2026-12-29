@@ -24,3 +24,7 @@ for (file in files) {
 }
 stopifnot(file.create(file.path(output, ".nojekyll")))
 message("Staged ", length(posts), " released posts")
+
+source("R/table-styles.R")
+ranking <- file.path(output, "posts/2026-06-10-housing_1/index.html")
+if (file.exists(ranking)) prepare_table_styles(ranking)
