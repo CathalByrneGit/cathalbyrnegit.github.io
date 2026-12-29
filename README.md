@@ -76,11 +76,13 @@ Pushes to `main` trigger a GitHub Actions build and deploy to GitHub Pages. Post
 
 ## AT Protocol comments
 
-The Pages build stages released posts, then runs the pinned [litedown adapter](https://github.com/CathalByrneGit/atproto-comments/tree/ae34b7ab751fa6fb6bd904e3816bce87f85907c4/examples/litedown). It sends public post URLs to the index and reads records from their authors’ servers. Readers can use the saved discussion without JavaScript. Under the Open policy the browser also refreshes on load and supports create-only sign-in, comments and replies. The browser checks the public fingerprints of hidden records and blocked authors. Treat these as discoverable by anyone with a candidate identifier. Other policies use static rendering only.
+The Pages build stages released posts, then runs the pinned [litedown adapter](https://github.com/CathalByrneGit/atproto-comments/tree/fdd87bb3cac4f6597cc8a7ee07712ffee6695176/examples/litedown). It sends public post URLs to the index and reads records from their authors’ servers. Readers can use the saved discussion without JavaScript. Under the Open policy the browser also refreshes on load and supports create-only sign-in, comments and replies. The browser checks the public fingerprints of hidden records and blocked authors. Treat these as discoverable by anyone with a candidate identifier. Other policies use static rendering only.
 
 The build pins external theme scripts in `R/theme-scripts.json`. Review new dependencies and update their resolved URL and SHA-384 integrity value when upgrading the theme. Test changes with a clean build. Keep all sites on this origin trusted because they share browser storage.
 
 ### Review locally
+
+For read-only external threads, edit `R/discussions.json`. Use the released path (for example `/posts/example/`) as the key. Its value may contain `document` (the Standard.site document AT URI) and/or `post` (the Bluesky announcement's `uri` and `cid` as an object). Select only verified article bindings. The article URL must match exactly. An empty map leaves native comments alone. The extra section refreshes on builds and follows the same block and hide lists. No external thread appears in the native reply form.
 
 Keep the comments checkout beside this blog and run `npm ci` there with Node 24. Use Python 3 and the blog's R packages. From a clean blog build with an empty or absent `_site`, run
 

@@ -33,6 +33,14 @@ Eurosky and Bluesky. They receive your IP address and the public identifiers
 needed for each lookup. Checking again repeats these requests. A live
 comment can appear in your browser before the next saved copy is built.
 
+Some posts may also have a **Discussion elsewhere** section. When I link
+a post to a Standard.site document or Bluesky announcement, the site build
+can copy public Leaflet comments, Pckt notes and Bluesky replies into that
+section. It shows the source, text, date and account handle when verified.
+The section updates when I rebuild the blog. A removed reply may remain
+visible until then. Your browser makes no extra requests to read it.
+You can ask me to hide a reply here using the email above.
+
 ## Signing in and posting
 
 Reading doesn’t require an account. If you enter a handle to sign in, your
