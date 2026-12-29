@@ -10,4 +10,4 @@ if (identical(Sys.getenv("GITHUB_ACTIONS"), "true")) {
   if (nzchar(rules)) writeLines(rules, file.path(state, "moderation.json"), useBytes = TRUE)
 }
 add_comments("https://cathalbyrnegit.github.io/", output = "_site",
-             state = state, moderation = "first")
+             state = state, moderation = "open")

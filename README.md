@@ -89,15 +89,15 @@ Rscript --vanilla R/comments.R
 node ../atproto-comments/dashboard/server.mjs --state .reader/blog
 ```
 
-Open the private dashboard link locally. Approve an author or a specific version, then rerun `Rscript --vanilla R/comments.R` to check the staged pages. Keep the entire `.reader/` directory private and backed up. The staging script copies HTML, the theme stylesheet, PNG figures and the frozen CSV and RDS data. Extend its file list when introducing other public assets.
+Open the private dashboard link locally. Hide a comment or block an author, then rerun `Rscript --vanilla R/comments.R` to check the staged pages. Keep the entire `.reader/` directory private and backed up. The staging script copies HTML, the theme stylesheet, PNG figures and the frozen CSV and RDS data. Extend its file list when introducing other public assets.
 
 ### Publish decisions
 
-First-time approval is the default. The hosted runner starts fresh on each deployment. To apply local decisions, replace the repository Actions secret `COMMENTS_MODERATION` with the contents of `.reader/blog/moderation.json` and rerun **Deploy Blog**. With the GitHub CLI installed and authenticated, use
+Open is the default. Valid comments and replies appear automatically on the next build. The hosted runner starts fresh on each deployment. To apply local decisions, replace the repository Actions secret `COMMENTS_MODERATION` with the contents of `.reader/blog/moderation.json` and rerun **Deploy Blog**. With the GitHub CLI installed and authenticated, use
 
 ```sh
 gh secret set COMMENTS_MODERATION < .reader/blog/moderation.json
 gh workflow run deploy.yml --ref main
 ```
 
-Only the saved policy and decisions travel to the runner. Never upload the ledger, reports or held bodies. Without the secret, every author awaits approval. Decisions in the local dashboard do not automatically update the hosted copy. The fresh runner depends on current discovery, so an index outage can temporarily omit comments. The next daily deployment retries discovery.
+Only the saved policy and decisions travel to the runner. Never upload the ledger, reports or held bodies. Without the secret, all validated threads are displayed. Decisions in the local dashboard do not automatically update the hosted copy. The fresh runner depends on current discovery, so an index outage can temporarily omit comments. The next daily deployment retries discovery.
