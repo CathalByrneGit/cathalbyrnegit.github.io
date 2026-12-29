@@ -26,11 +26,22 @@
 
 /* ── Halftone parchment base ──────────────────────────── */
 body {
-  background-color: var(--bg) !important;
-  background-image: radial-gradient(var(--dot) 1px, transparent 1px) !important;
-  background-size: 16px 16px !important;
   color: var(--text) !important;
   font-family: 'Libre Baskerville', Georgia, serif;
+}
+
+/* Keep the reading column, but paint the page beyond its edges. */
+@media screen {
+  html::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: var(--bg) radial-gradient(var(--dot) 1px, transparent 1px) 0 0 / 16px 16px;
+    filter: var(--invert-filter, none);
+    pointer-events: none;
+  }
+  body { background: transparent !important; }
 }
 
 /* ── Remove @article card boxes ──────────────────────── */
