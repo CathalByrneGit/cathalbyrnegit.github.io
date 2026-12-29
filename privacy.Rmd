@@ -1,0 +1,54 @@
+---
+title: "Privacy & comments"
+---
+
+I’m Cathal. I run this blog and decide which comments appear here.
+If you want a comment hidden or have a privacy question, [email me](mailto:cathal470@gmail.com).
+For a comment, the post link and enough detail to identify the comment will help.
+Please don’t send passwords or sign-in codes.
+
+## When you read the blog
+
+I don’t use advertising or audience analytics. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
+hosts the site and logs visitors’ IP addresses for security. Your browser also
+requests fonts from [Google](https://policies.google.com/privacy) and styles
+and scripts from [jsDelivr](https://www.jsdelivr.com/terms/privacy-policy).
+Those requests share your IP address and browser details with the providers.
+They may process data outside the European Economic Area. Their privacy notices
+explain how they handle data and international transfers.
+
+## How comments appear
+
+When I rebuild the blog, the build looks up public AT Protocol comments that
+point to each post’s URL. It uses Microcosm’s public index to find them and
+checks the records on the authors’ servers. Reading the discussion here
+doesn’t sign you in or send a request to the comment index.
+
+Valid comments and replies can appear **without prior approval**. Anyone
+can read or copy the text, posting time, reply relationships and verified
+handle when available. The page source can also contain a permanent account
+identifier and record references. I can hide comments, hide conversations
+or block authors from appearing here.
+
+The blog normally rebuilds daily. If you edit or delete a record at its
+source, the change can take until the next successful rebuild to show up.
+Hiding it here leaves the original record and any copies held elsewhere
+under their respective owners’ control.
+
+## What I keep and why
+
+I rely on my legitimate interests in running this site, hosting public
+discussion of my posts and preventing abuse. I keep public comments on the
+blog while they remain available and relevant to the discussion. For local
+review I keep a private copy of the last fetched discussion until it is
+refreshed or cleared. I keep record identifiers to find comments again and
+moderation decisions for as long as they’re needed to manage the discussion.
+If you email me, I use your details to respond and keep the correspondence
+for as long as needed to deal with the request.
+
+## Your choices
+
+You can [contact me](mailto:cathal470@gmail.com) to ask what information I
+hold about you, request a copy, correction, deletion or restriction, or
+object to how I use it. You can also raise a concern with Ireland’s
+[Data Protection Commission](https://dataprotection.ie/en/individuals/exercising-your-rights/raising-concern-commission).

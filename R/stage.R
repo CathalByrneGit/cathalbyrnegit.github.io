@@ -7,7 +7,7 @@ today <- format(Sys.time(), "%Y-%m-%d", tz = "UTC")
 posts <- list.dirs("posts", recursive = FALSE, full.names = FALSE)
 posts <- posts[grepl("^[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-zA-Z0-9_-]+$", posts)]
 posts <- posts[substr(posts, 1, 10) <= today]
-pages <- c("index.html", "about.html", "tools.html", "posts/index.html",
+pages <- c("index.html", "about.html", "privacy.html", "tools.html", "posts/index.html",
            list.files("tags", pattern = "[.]html$", full.names = TRUE),
            file.path("posts", posts, "index.html"))
 files <- c(pages, "assets/style.css")

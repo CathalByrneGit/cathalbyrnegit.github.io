@@ -14,7 +14,7 @@ output:
         20: ["/assets/style.css"]
       js: ["@appendix"]
       include_before: "[Home](/index.html) [Hmmmm](/posts/index.html) [Tools](/tools.html) [About](/about.html)"
-      include_after: "&copy; 2026 Cathal"
+      include_after: "&copy; 2026 Cathal · [Privacy & comments](/privacy.html)"
     options:
       toc: true
       embed_resources: false
