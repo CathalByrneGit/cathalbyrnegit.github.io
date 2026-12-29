@@ -1,0 +1,58 @@
+{
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.14.52/js/lt.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.14.52/js/lt.min.js",
+    "sha384-lsjdyCPcgTqUporkiGkhgOSCoftvniqDUeCziXijq4znSyQyVsBjkF5DRacSpKEX"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/appendix.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/appendix.min.js",
+    "sha384-LEIfr7Hk8e749Q4ilGDf9xaZuu6KsR/HcTiKTL/kfGX2trn0Q8ybakSKTz/V9WdO"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/callout.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/callout.min.js",
+    "sha384-7WVMYDgYyd5Qw8cXfyQ9ObZIN93XHC52JHDISnqVMcSZSYouYfJllbPH1KUYmyea"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/copy-button.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/copy-button.min.js",
+    "sha384-1D/GcG4vIQbPBOo6XQy1RfkQFip8nHMD4EHwZUQDRTsQcX0soq05NcFvAgZhmMR0"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/fold-details.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/fold-details.min.js",
+    "sha384-pVc7Go71S5Wdf3F8MLkDNbVvks/XdtFo56fYJ/67q7864BSp/Xj2eWEtEU1HHIEV"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/heading-anchor.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/heading-anchor.min.js",
+    "sha384-i/j0//TFPLiFT4TiD+dw2bwp1qMXz8WSRCEx4ttWZYoQfqbhnQyIY0rCzlHuqKKA"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/nav-highlight.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/nav-highlight.min.js",
+    "sha384-9d+pSXH+4H1i6KRUxMEsAO4cgIHlzCyjZTOZGW09SDri+rEUEyot2YAikoTk0IqI"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/pages.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/pages.min.js",
+    "sha384-O9PEkK5l7Z4BaLJ7KLEre5IfW7QFfL4YEYGSYUgty8LJMh96BDTCgJobVwhV1kvU"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/prism-lite.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/prism-lite.min.js",
+    "sha384-mP130zZfgrLHymU6GUiyNQWtnAzKl2WHNO31d9T/S14d1GiCwlMJAbgAffT7gx72"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/sidenotes.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/sidenotes.min.js",
+    "sha384-eayeupMULuzyxERhqTsBvaGLzKcx+vWfiWFK1nGt9aLLYV/wt28B5N9rOUdNvtJe"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/toc-highlight.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/toc-highlight.min.js",
+    "sha384-VfdJ6hCjRuXkVT/m+SK/AmXvBrAFsulQ4yPm/cfzKJFEYZhsJCAKwb2EXYoOaIY+"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@v1.14.35/js/g2-patches.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@v1.14.35/js/g2-patches.min.js",
+    "sha384-fqEqiZ+NlD7Du7nZ2NiE5sajefXCO7R9ft/+p1dP8unMBTqrvwNmaLlNAzR59XJI"
+  ],
+  "https://unpkg.com/@antv/g2@5/dist/g2.min.js": [
+    "https://unpkg.com/@antv/g2@5.4.9/dist/g2.min.js",
+    "sha384-K52aqFn6kHgn2qZ6ouXu0nL+9UeIEBADQtVE+z4P3gr+Q8myuIy5OvAKKGn6eJkP"
+  ],
+  "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/lt.min.js": [
+    "https://cdn.jsdelivr.net/npm/@xiee/utils@1.18.5/js/lt.min.js",
+    "sha384-jgMZXbZcwjEFOWCossWcjZg7LZ+DVV2kQgjFzFgPRVAlsQpIPhaDsowCekPbsIYA"
+  ]
+}

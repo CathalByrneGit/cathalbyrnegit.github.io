@@ -74,9 +74,11 @@ Pushes to `main` trigger a GitHub Actions build and deploy to GitHub Pages. Post
 
 ---
 
-## Static comments
+## AT Protocol comments
 
-The Pages build stages released posts, then runs the pinned [litedown adapter](https://github.com/CathalByrneGit/atproto-comments/tree/b1f683cb26f62e2ddb926e069c426f65a046eeb9/examples/litedown). It sends public post URLs to the index and reads records from their authors’ servers. Readers see prebuilt discussions without JavaScript. No public sign-in or posting endpoint is enabled.
+The Pages build stages released posts, then runs the pinned [litedown adapter](https://github.com/CathalByrneGit/atproto-comments/tree/9683cff2d17b9bb382ded373820a86b1eced1ff8/examples/litedown). It sends public post URLs to the index and reads records from their authors’ servers. Readers can use the saved discussion without JavaScript. Under the Open policy the browser also refreshes on load and supports create-only sign-in, comments and replies. The browser checks the public fingerprints of hidden records and blocked authors. Treat these as discoverable by anyone with a candidate identifier. Other policies use static rendering only.
+
+The build pins external theme scripts in `R/theme-scripts.json`. Review new dependencies and update their resolved URL and SHA-384 integrity value when upgrading the theme. Test changes with a clean build. Keep all sites on this origin trusted because they share browser storage.
 
 ### Review locally
 
@@ -100,4 +102,4 @@ gh secret set COMMENTS_MODERATION < .reader/blog/moderation.json
 gh workflow run deploy.yml --ref main
 ```
 
-Only the saved policy and decisions travel to the runner. Never upload the ledger, reports or held bodies. Without the secret, all validated threads are displayed. Decisions in the local dashboard do not automatically update the hosted copy. The fresh runner depends on current discovery, so an index outage can temporarily omit comments. The next daily deployment retries discovery.
+The runner receives the saved policy and decisions for filtering. Never upload the ledger, reports or held bodies. Without the secret, all validated threads are displayed. Decisions in the local dashboard do not automatically update the hosted copy. The fresh runner depends on current discovery, so an index outage can temporarily omit comments. The next daily deployment retries discovery.
