@@ -49,7 +49,7 @@ Each post's `tags:` frontmatter is rendered as clickable `#hashtag` links wherev
 
 ## Data freeze
 
-All primary data is committed as frozen `.rds` files under `posts/2026-06-10-housing_1/data/`. The site build makes no network calls — published figures cannot change unless `data/refresh.R` is run deliberately, the diff is reviewed, and the result is committed. See `data/MANIFEST.csv` for MD5 hashes and refresh dates.
+All primary data is committed as frozen `.rds` files under `posts/2026-06-10-housing_1/data/`. Rendering the article figures makes no network calls — published figures cannot change unless `data/refresh.R` is run deliberately, the diff is reviewed, and the result is committed. See `data/MANIFEST.csv` for MD5 hashes and refresh dates.
 
 To refresh:
 
@@ -70,6 +70,34 @@ litedown::fuse_site(".")
 
 ## Deploy
 
-Pushes to `main` trigger a GitHub Actions build and deploy to `gh-pages`. Posts dated in the future are excluded from each deployment automatically — the full series can sit on `main` and release itself daily at 06:30 UTC.
+Pushes to `main` trigger a GitHub Actions build and deploy to GitHub Pages. Posts dated in the future are excluded from each deployment automatically — the full series can sit on `main` and release itself daily at 06:30 UTC.
 
 ---
+
+## Static comments
+
+The Pages build stages released posts, then runs the pinned [litedown adapter](https://github.com/CathalByrneGit/atproto-comments/tree/b1f683cb26f62e2ddb926e069c426f65a046eeb9/examples/litedown). It sends public post URLs to the index and reads records from their authors’ servers. Readers see prebuilt discussions without JavaScript. No public sign-in or posting endpoint is enabled.
+
+### Review locally
+
+Keep the comments checkout beside this blog and run `npm ci` there with Node 24. Use Python 3 and the blog's R packages. From a clean blog build with an empty or absent `_site`, run
+
+```sh
+Rscript build.R
+Rscript --vanilla R/stage.R
+Rscript --vanilla R/comments.R
+node ../atproto-comments/dashboard/server.mjs --state .reader/blog
+```
+
+Open the private dashboard link locally. Approve an author or a specific version, then rerun `Rscript --vanilla R/comments.R` to check the staged pages. Keep the entire `.reader/` directory private and backed up. The staging script copies HTML, the theme stylesheet, PNG figures and the frozen CSV and RDS data. Extend its file list when introducing other public assets.
+
+### Publish decisions
+
+First-time approval is the default. The hosted runner starts fresh on each deployment. To apply local decisions, replace the repository Actions secret `COMMENTS_MODERATION` with the contents of `.reader/blog/moderation.json` and rerun **Deploy Blog**. With the GitHub CLI installed and authenticated, use
+
+```sh
+gh secret set COMMENTS_MODERATION < .reader/blog/moderation.json
+gh workflow run deploy.yml --ref main
+```
+
+Only the saved policy and decisions travel to the runner. Never upload the ledger, reports or held bodies. Without the secret, every author awaits approval. Decisions in the local dashboard do not automatically update the hosted copy. The fresh runner depends on current discovery, so an index outage can temporarily omit comments. The next daily deployment retries discovery.

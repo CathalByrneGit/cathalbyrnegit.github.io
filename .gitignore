@@ -33,3 +33,6 @@ Thumbs.db
 *.html
 posts/*/index__files/
 _site/
+
+# Private AT Protocol comment ledger and moderation decisions
+.reader/

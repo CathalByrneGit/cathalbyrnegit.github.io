@@ -42,25 +42,29 @@ jobs:
       - name: Build site
         run: Rscript build.R
 
-      - name: Stage (excluding future-dated posts)
-        run: |
-          TODAY=$(date -u +%F)
-          EXCLUDES=""
-          for d in posts/*/; do
-            name=$(basename "$d")
-            postdate=$(echo "$name" | grep -oE '^[0-9]{4}-[0-9]{2}-[0-9]{2}' || true)
-            if [ -n "$postdate" ] && [ "$postdate" \> "$TODAY" ]; then
-              echo "Holding back: $name"
-              EXCLUDES="$EXCLUDES --exclude=posts/$name/"
-            fi
-          done
-          mkdir -p _site
-          rsync -av \
-            --exclude='.git/' --exclude='.github/' --exclude='.claude/' \
-            --exclude='*.Rmd' --exclude='*.R' --exclude='_litedown.yml' \
-            --exclude='*.Rproj' --exclude='_site/' \
-            $EXCLUDES . _site/
-          touch _site/.nojekyll
+      - name: Stage released pages and public assets
+        run: Rscript --vanilla R/stage.R
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - uses: actions/checkout@v4
+        with:
+          repository: CathalByrneGit/atproto-comments
+          ref: b1f683cb26f62e2ddb926e069c426f65a046eeb9
+          path: .reader/tool
+          persist-credentials: false
+
+      - name: Install pinned comment reader
+        working-directory: .reader/tool
+        run: npm ci --omit=dev --ignore-scripts --no-audit
+
+      - name: Render moderated discussions
+        env:
+          COMMENTS_TOOL: .reader/tool
+          COMMENTS_MODERATION: ${{ secrets.COMMENTS_MODERATION }}
+        run: Rscript --vanilla R/comments.R
 
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -325,4 +325,7 @@ blockquote:has(> p > em:only-child) {
   .pullstat { color: #000; }
 }
 
-
+/* Allow long unbroken words in the article to wrap on narrow screens. */
+@media (max-width: 480px) {
+  main { overflow-wrap: anywhere; }
+}
